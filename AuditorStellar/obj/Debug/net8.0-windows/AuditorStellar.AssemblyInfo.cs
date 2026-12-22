@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AuditorStellar")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0739d59e7af62371805771efcca53db64103b6a1")]
 [assembly: System.Reflection.AssemblyProductAttribute("AuditorStellar")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AuditorStellar")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
