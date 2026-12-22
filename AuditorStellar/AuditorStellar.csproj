@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <!-- .NET 8 Windows Forms. Compatible con SQL Server 2016 y niveles de compatibilidad antiguos. -->
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>AuditorStellar</RootNamespace>
+    <AssemblyName>AuditorStellar</AssemblyName>
+    <ApplicationTitle>Auditor de Documentos Stellar · CASAPRO HOMECENTER</ApplicationTitle>
+    <!-- Icono corporativo CASAPRO (mismo que usa TICKETS-CASAPRO). -->
+    <ApplicationIcon>Assets\Logo.ico</ApplicationIcon>
+    <!-- Permite ejecutar el binario compilado para net8.0 sobre runtimes de mayor versión si no está instalado .NET 8. -->
+    <RollForward>Major</RollForward>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Microsoft.Data.SqlClient 5.2.2 soporta Encrypt=False;TrustServerCertificate=True para servidores internos. -->
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="5.2.2" />
+    <!-- ClosedXML 0.104.2 genera el reporte .xlsx con tabla y formato corporativo. -->
+    <PackageReference Include="ClosedXML" Version="0.104.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Assets\Logo.ico" LogicalName="AuditorStellar.Assets.Logo.ico" />
+    <EmbeddedResource Include="Assets\Logo.png" LogicalName="AuditorStellar.Assets.Logo.png" />
+  </ItemGroup>
+
+</Project>
